@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>和禾本草杂粮营养素 - 官方网站</title>
+    <style>
+        :root {
+            --primary-color: #8B5A2B; /* 深褐色 */
+            --accent-color: #E6B450; /* 金色 */
+            --bg-light: #F9F7F2; /* 米白色背景 */
+            --text-dark: #333333;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.8;
+        }
+        /* 通用样式 */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+        }
+        .btn {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: var(--accent-color);
+        }
+        
+        /* 导航栏 */
+        header {
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        /* 焦点图 (Hero Section) */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80'); /* 替换为您的产品图 */
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            color: #fff;
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+
+        /* 板块样式 */
+        section {
+            padding: 60px 0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--accent-color);
+            margin: 10px auto;
+        }
+
+        /* 产品成分网格 */
+        .ingredients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+        .ingredient-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--accent-color);
+        }
+        .ingredient-card h3 {
+            margin-top: 10px;
+            font-size: 1.2rem;
+        }
+
+        /* 优势对比 */
+        .features {
+            background-color: #fff;
+        }
+        .feature-box {
+            margin-bottom: 30px;
+        }
+
+        /* 招商招聘 */
+        .recruitment {
+            background-color: var(--primary-color);
+            color: #fff;
+        }
+        .recruitment h2, .recruitment h3 {
+            color: var(--accent-color);
+        }
+        .job-card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        /* 页脚 */
+        footer {
+            background: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .contact-highlight {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .warning-box {
+            border: 1px solid var(--accent-color);
+            padding: 15px;
+            margin-top: 20px;
+            display: inline-block;
+            color: #fff;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .nav-links { display: none; } /* 简化处理，实际开发需做汉堡菜单 */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">和禾本草</div>
+                <div class="nav-links">
+                    <a href="#home">首页</a>
+                    <a href="#about">健康理念</a>
+                    <a href="#product">产品介绍</a>
+                    <a href="#recruitment">招贤纳士</a>
+                    <a href="#contact">联系我们</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 首页焦点图 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>和禾本草杂粮营养素</h1>
+            <h2>控糖专用食品 | 厨房就是最好的药房</h2>
+            <p>继承中医“未病先防”理论，融合地中海与东方膳食智慧。<br>让营养食疗成为慢病管理的决定性武器。</p>
+            <a href="#contact" class="btn">咨询详情</a>
+        </div>
+    </section>
+
+    <!-- 健康背景 -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">舌尖上的健康保卫战</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: justify;">
+                <p>民以食为天，食物是人类赖以生存的物质基础。现代科学证实，不当饮食是糖尿病、高血压、癌症等“吃出来的病”的高危因素。</p>
+                <p>面对我国日益严峻的老龄化趋势和慢病高发挑战，<strong>营养食疗</strong>作为一种非药物干预手段，正成为慢病管理的关键抓手。我们秉持“饮食为生人之本”的古训，致力于用食物补益元气，调理身体。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品介绍 -->
+    <section id="product" class="features">
+        <div class="container">
+            <h2 class="section-title">核心成分与功效</h2>
+            
+            <div class="ingredients-grid">
+                <!-- 控糖组 -->
+                <div class="ingredient-card">
+                    <h3>控糖主力</h3>
+                    <p><strong>小米、玉米、燕麦、魔芋</strong></p>
+                    <p style="font-size: 0.9em; color: #666;">低升糖指数（GI），延缓葡萄糖吸收。魔芋葡甘聚糖增加饱腹感。</p>
+                </div>
+                <!-- 药食同源组 -->
+                <div class="ingredient-card">
+                    <h3>代谢调节</h3>
+                    <p><strong>玉米须、鸡内金、覆盆子</strong></p>
+                    <p style="font-size: 0.9em; color: #666;">调节糖脂代谢，健脾消食，调理代谢机能。</p>
+                </div>
+                <!-- 滋补组 -->
+                <div class="ingredient-card">
+                    <h3>均衡营养</h3>
+                    <p><strong>山药、南瓜、茯苓、核桃、黑芝麻</strong></p>
+                    <p style="font-size: 0.9em; color: #666;">补中益气，利水渗湿，补充优质脂肪与微量元素。</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 50px; background: #F9F7F2; padding: 30px; border-radius: 10px;">
+                <h3>📜 食用指南</h3>
+                <ul>
+                    <li><strong>产品定位：</strong>一种和禾本草杂粮营养素（控糖专用食品）</li>
+                    <li><strong>用法用量：</strong>每日 2-3 次，每次 30 克。建议饭前或饥饿时饮用。</li>
+                    <li><strong>周期建议：</strong>连续饮用 3 个月有明显成效。</li>
+                    <li><strong>禁忌提示：</strong>对魔芋和核桃过敏人群慎服。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 招商招聘 -->
+    <section id="recruitment" class="recruitment">
+        <div class="container">
+            <h2 class="section-title" style="color: #fff;">招贤纳士</h2>
+            <p style="text-align: center;">浙江阿远知识产权有限公司 - 发明家团队领衔</p>
+            
+            <div class="job-card">
+                <h3>招聘职位：区域总经理 (CEO)</h3>
+                <p>面向国内外选招独立核算的街道、镇、乡级别总经理。</p>
+                <br>
+                <h4>我们要找的人：</h4>
+                <ul>
+                    <li>有志于知识产权、乡村振兴及健康养生事业。</li>
+                    <li>大专以上文化程度（含在校生），硕士、博士、军人优先。</li>
+                    <li>通过笔试和面试考核。</li>
+                </ul>
+                <br>
+                <h4>待遇与前景：</h4>
+                <p>两年试用实验期。表现优异者可提前转正，颁发任职证书（有效期10年，可续展）。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚与联系 -->
+    <footer id="contact">
+        <div class="container">
+            <h2>联系我们</h2>
+            <p>浙江阿远知识产权有限公司</p>
+            
+            <div class="contact-highlight">
+                电话：0576-83378088 <br>
+                手机：15967037670 / 13906551355
+            </div>
+
+            <div class="warning-box">
+                <strong>特别声明</strong><br>
+                因原材料和生产能力所限，本产品目前仅供省部军级以上单位<br>和发明家陈招远家长，敬请谅解！
+            </div>
+
+            <p style="margin-top: 40px; font-size: 0.8rem;">
+                &copy; 2024 浙江阿远知识产权有限公司 版权所有<br>
+                本产品不能替代药物治疗疾病，仅作为营养辅助干预。
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
